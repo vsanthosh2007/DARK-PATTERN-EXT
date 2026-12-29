@@ -1,0 +1,67 @@
+{
+  "labels": [
+    "neutral",
+    "false_urgency",
+    "confirm_shaming"
+  ],
+  "ccpa_2023_mapping": {
+    "false_urgency": "False Urgency (CCPA 2023, Annexure 1, Item 1)",
+    "confirm_shaming": "Confirm Shaming (CCPA 2023, Annexure 1, Item 2)",
+    "neutral": "No dark pattern detected"
+  },
+  "seed": 42,
+  "split_method": "group_stratified_by_normalized_template",
+  "mixed_label_template_groups": 1,
+  "cross_split_template_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "full": {
+      "neutral": 1148,
+      "false_urgency": 554,
+      "confirm_shaming": 111
+    },
+    "train": {
+      "neutral": 1128,
+      "false_urgency": 387,
+      "confirm_shaming": 77
+    },
+    "val": {
+      "neutral": 238,
+      "false_urgency": 83,
+      "confirm_shaming": 17
+    },
+    "test": {
+      "neutral": 172,
+      "false_urgency": 84,
+      "confirm_shaming": 17
+    },
+    "hard_negatives": {
+      "neutral": 64
+    }
+  },
+  "excluded_mathur_raw_counts": {
+    "Social Proof / Activity Notification": 313,
+    "Misdirection / Pressured Selling": 67,
+    "Obstruction / Hard to Cancel": 31,
+    "Misdirection / Visual Interference": 25,
+    "Sneaking / Hidden Subscription": 14,
+    "Social Proof / Testimonials of Uncertain Origin": 12,
+    "Misdirection / Trick Questions": 9,
+    "Sneaking / Sneak into Basket": 7,
+    "Forced Action / Forced Enrollment": 6,
+    "Sneaking / Hidden Costs": 5
+  },
+  "rule_based_classes_phase4": [
+    "trick_question",
+    "forced_action"
+  ],
+  "hard_negatives_merged": {
+    "train_added": 324,
+    "val_added": 66,
+    "hard_negatives_test": 64,
+    "original_test_sha256": "fa88596e07b18f21c3c9139689d007edf16b57b206f2f6fa06aa77b0ad14f08e"
+  }
+}

@@ -1,0 +1,26 @@
+# Third-party reference repo (never redistribute)
+reference/
+
+# Raw downloaded datasets (reproducible via download_data.py & CREDITS.md)
+training/data/raw/
+training/data/raw_extra/
+
+# Model checkpoints & Colab archives
+training/outputs/
+backend/model/
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Python / Jupyter / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+Thumbs.db
